@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: toolbox-pro-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_NAME
+        value: ToolBox Pro API
+      - key: REMBG_MODEL
+        value: u2netp
+      - key: CORS_ORIGINS
+        value: http://localhost:5173,http://127.0.0.1:5173
+      - key: CORS_ORIGIN_REGEX
+        value: ^https://.*\.vercel\.app$
+      - key: MAX_FILE_SIZE_MB
+        value: "50"
+      - key: TEMP_FILE_TTL_SECONDS
+        value: "600"

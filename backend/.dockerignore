@@ -1,0 +1,13 @@
+# Ignore files when building backend Docker image
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+temp/*
+!temp/.gitkeep
+tests/
+.pytest_cache/
+*.log

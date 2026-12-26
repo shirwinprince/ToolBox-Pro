@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+frontend/dist/
+frontend/.vite/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+backend/venv/
+backend/.venv/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Temporary uploaded/processed files
+backend/temp/*
+!backend/temp/.gitkeep
+*.tmp
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model caches
+.u2net/
+*.onnx
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage

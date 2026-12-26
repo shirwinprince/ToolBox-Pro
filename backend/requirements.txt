@@ -1,0 +1,32 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.12
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+
+# Image Processing
+Pillow>=10.4.0
+opencv-python-headless>=4.10.0.84
+numpy>=1.26.4,<2.3.0
+rembg>=2.0.59
+onnxruntime>=1.19.0
+
+# PDF Processing
+PyMuPDF>=1.24.10
+pypdf>=5.0.0
+pdf2docx>=0.5.8
+reportlab>=4.2.5
+
+# Document & Spreadsheet Processing
+python-docx>=1.1.2
+openpyxl>=3.1.5
+python-pptx>=1.0.2
+
+# File / Code / Barcode Utilities
+qrcode[pil]>=8.0
+python-barcode>=0.15.1
+
+# Testing
+httpx>=0.27.2
+pytest>=8.3.3
